@@ -1,5 +1,6 @@
 [
   "https://huggingface.co/blog/3d-lora-finetuning",
+  "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
   "https://huggingface.co/blog/CohereLabs/introducing-north-mini-code",
   "https://huggingface.co/blog/Dharma-AI/dharma-field-extractor",
   "https://huggingface.co/blog/Dharma-AI/direct-preference-optimization-beyond-chatbots",
@@ -123,6 +124,7 @@
   "https://huggingface.co/blog/ibm-granite/granite-4-1",
   "https://huggingface.co/blog/ibm-granite/granite-4-2",
   "https://huggingface.co/blog/ibm-granite/granite-4-vision",
+  "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
   "https://huggingface.co/blog/ibm-granite/granite-embedding-multilingual-r2",
   "https://huggingface.co/blog/ibm-granite/granite-speech-5",
   "https://huggingface.co/blog/ibm-granite/granite-speech-5-0-470m-turboctc",
@@ -174,6 +176,7 @@
   "https://huggingface.co/blog/native-speed-vllm-transformers-backend",
   "https://huggingface.co/blog/nunchaku-diffusers",
   "https://huggingface.co/blog/nvidia/accelerating-fine-tuning-nvidia-nemo-automodel",
+  "https://huggingface.co/blog/nvidia/autofa",
   "https://huggingface.co/blog/nvidia/build-korean-agents-with-nemotron-personas",
   "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
   "https://huggingface.co/blog/nvidia/cosmos-3-for-physical-ai",
